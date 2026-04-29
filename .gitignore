@@ -1,0 +1,14 @@
+# Ignore database
+argo_full.db
+argo_faiss_meta.pkl
+argo_faiss.index
+
+# Ignore data folder
+Data/
+
+# Optional (recommended)
+__pycache__/
+*.pyc
+.env
+*.pkl
+*.index
